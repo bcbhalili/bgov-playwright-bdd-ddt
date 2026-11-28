@@ -23,9 +23,4 @@ Then('the user should be redirected to {string}', async ({ page }, url: string) 
     const newPage = await page.waitForEvent('popup')
     await newPage.waitForLoadState()
     await expect(newPage).toHaveURL(url)
-    // Recaptcha stage
-    // await newPage.getByRole('button', { name: 'Begin begin' }).click()
-    // const newPage2 = await page.waitForEvent('popup')
-    // await newPage.waitForLoadState()
-    // await newPage2.getByRole('textbox', { name: 'email' }).isVisible()
 });

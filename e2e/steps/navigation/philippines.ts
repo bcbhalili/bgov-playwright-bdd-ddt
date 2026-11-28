@@ -1,8 +1,8 @@
 import { expect } from "@playwright/test";
 import { createBdd } from "playwright-bdd";
-import { POManager } from "../../pages/POManager";
 import { test } from "../../ManagerFixture";
-const { Given, When, Then } = createBdd(test);
+
+const { Then } = createBdd(test);
 
 Then('the user moves the mouse in the top-left corner of the screen', async ({ page }) => {
     await page.mouse.move(0, 0)
