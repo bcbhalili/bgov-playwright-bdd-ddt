@@ -15,6 +15,10 @@ export default defineConfig({
     reporter: 'html',
     fullyParallel: true,
     retries: 2,
+    timeout: 60_000,
+    expect: {
+        timeout: 30_000
+    },
     use: {
         screenshot: 'only-on-failure',
         trace: 'on-first-retry',

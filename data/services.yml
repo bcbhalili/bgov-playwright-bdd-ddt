@@ -12,3 +12,30 @@ services:
   disaster-and-weather:
     name: Disaster and Weather
     subUrl: /services?category=disaster-weather
+  education:
+    name: Education
+    subUrl: /services?category=education
+  employment:
+    name: Employment
+    subUrl: /services?category=employment
+  health:
+    name: Health
+    subUrl: /services?category=health
+  housing:
+    name: Housing
+    subUrl: /services?category=housing
+  passport-and-travel:
+    name: Passport and Travel
+    subUrl: /services?category=passport-travel
+  social-services:
+    name: Social Services
+    subUrl: /services?category=social-services
+  tax:
+    name: Tax
+    subUrl: /services?category=tax
+  transport-and-driving:
+    name: Transport and Driving
+    subUrl: /services?category=transport-driving
+  uncategorized:
+    name: Uncategorized
+    subUrl: /services?category=uncategorized

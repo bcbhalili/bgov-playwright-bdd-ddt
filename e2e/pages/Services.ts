@@ -20,9 +20,9 @@ export class Services extends BasePage {
         await this.page.getByPlaceholder(placeholder).fill(searchTerm)
     }
     async validateResult(searchTerm: string) {
-        await expect(this.page.getByRole('listitem').getByRole('heading', { name: searchTerm })).toBeVisible()
+        await expect(this.page.getByRole('listitem').getByRole('heading', { name: searchTerm, exact: true })).toBeVisible()
     }
     async clickResult(searchTerm: string) {
-        await this.page.getByRole('listitem').getByRole('heading', { name: searchTerm }).click()
+        await this.page.getByRole('listitem').getByRole('heading', { name: searchTerm, exact: true }).click()
     }
 }
